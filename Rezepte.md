@@ -1,6 +1,3 @@
-Hier die Standard Rezepte die in Brewery enthalten sind.  
-Diese können und sollten natürlich in der Config geändert, oder weitere hinzugefügt werden, um das abschauen zu verhindern.
-
 Manche Rezepte sind etwas schwerer zu perfektionieren, andere ganz leicht. Daher sind hier auch manche Rezepte etwas vage gelassen.
 
 
