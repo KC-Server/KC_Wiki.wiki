@@ -20,7 +20,7 @@
 ### * ![](https://i.ibb.co/TvFWnwt/Cheese.png)
 
 ### *  **Messer**
-### * ![](https://ibb.co/48TfMxk)
+### * ![](https://i.ibb.co/dP2c6yZ/Knife.png)
 
 ### * **Geschnittener Käse**
 ### * ![](https://i.ibb.co/H20CZSc/Sliced-Cheese.png)
