@@ -18,3 +18,5 @@
 
 ### * **Käse**
 ### * ![](https://i.ibb.co/TvFWnwt/Cheese.png)
+### * **Geschnittener Käse**
+### * ![](https://i.ibb.co/H20CZSc/Sliced-Cheese.png)
